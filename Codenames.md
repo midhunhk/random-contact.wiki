@@ -1,10 +1,10 @@
-NebulaWave
-PhoenixPulse
-QuantumRider
-StellarSync
-Cybershadow
-ChronoCore
-OdysseyLink
-InfinityFlow
-LunaGuard
-SolarBurst
+* NebulaWave
+* PhoenixPulse
+* QuantumRider
+* StellarSync
+* Cybershadow
+* ChronoCore
+* OdysseyLink
+* InfinityFlow
+* LunaGuard
+* SolarBurst
