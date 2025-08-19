@@ -1,10 +1,18 @@
-* NebulaWave
-* PhoenixPulse
-* QuantumRider
-* StellarSync
-* Cybershadow
-* ChronoCore
-* OdysseyLink
-* InfinityFlow
-* LunaGuard
-* SolarBurst
+|Version | Codename  |
+|--------|-----------|
+| 2.3 | Jan 2016 |
+| 3.0 | Hypercube |
+| 3.1 | Telephone |
+| 3.2 | Blackbird |
+| 4.0 | Nova |
+| 5.0 | NebulaWave|
+| 5.1 | NebulaWave|
+| |PhoenixPulse|
+| |QuantumRider|
+| |StellarSync|
+| |Cybershadow|
+| |ChronoCore|
+| |OdysseyLink|
+| |InfinityFlow|
+| |LunaGuard|
+| |SolarBurst|
