@@ -1,5 +1,8 @@
 |Version | Codename  |
 |--------|-----------|
+| 2.0 | Nov 2013 |
+| 2.1 | Jan 2014 |
+| 2.2 | Nov 2014 |
 | 2.3 | Jan 2016 |
 | 3.0 | Hypercube |
 | 3.1 | Telephone |
