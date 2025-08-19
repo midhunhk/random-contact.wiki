@@ -10,12 +10,13 @@
 | 4.0 | Nova |
 | 5.0 | NebulaWave|
 | 5.1 | NebulaWave|
-| |PhoenixPulse|
-| |QuantumRider|
-| |StellarSync|
-| |Cybershadow|
-| |ChronoCore|
-| |OdysseyLink|
-| |InfinityFlow|
-| |LunaGuard|
-| |SolarBurst|
+| TBC | Pulsar|
+| TBC | Comet|
+| TBC | Protocol|
+| TBC | Stardust |
+| TBC | Cipher |
+| TBC | Nexus |
+| TBC | Volt |
+| TBC | Blueprint |
+| TBC | Catalyst |
+| TBC | Jigsaw |
