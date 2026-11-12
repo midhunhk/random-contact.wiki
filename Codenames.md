@@ -10,7 +10,7 @@
 | 4.0 | Nova |
 | 5.0 | NebulaWave|
 | 5.1 | NebulaWave|
-| TBC | Pulsar|
+| 5.2 | Pulsar|
 | TBC | Comet|
 | TBC | Protocol|
 | TBC | Stardust |
